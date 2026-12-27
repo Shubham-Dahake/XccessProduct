@@ -1,121 +1,134 @@
 
 # XccessProduct — Modern Essentials
 
-XccessProduct is a modern, responsive e-commerce demo website designed to showcase a collection of everyday products across different categories, including technology, home, fashion, wellness, sports, and creativity.
+**XccessProduct** is a modern, responsive e-commerce website designed to bring together useful, stylish, and everyday products in one place.
 
-The website focuses on clean design, easy navigation, product discovery, and a smooth shopping experience.
+The website features a clean editorial design, attractive product categories, interactive shopping bag, product search, and filtering functionality.
 
-## 🌐 Live Demo
+## 🌐 Live Website
 
-Add your website URL here after deploying it on AWS S3.
+**Visit XccessProduct:**  
+http://xccessproduct.s3-website-us-east-1.amazonaws.com
 
-## 📌 Project Overview
+## 🖥️ Website Preview
 
-XccessProduct provides a simple online shopping interface where users can explore products, search for items, filter products by category, sort products by price, and manage their shopping bag.
+XccessProduct offers a thoughtfully designed shopping experience with a modern layout, elegant typography, and a minimal color palette.
 
-This project is developed using frontend technologies and can be hosted as a static website on Amazon S3.
+## ✨ Website Features
 
-## ✨ Features
-
-- Modern and responsive user interface
+- Modern and clean user interface
+- Responsive design for desktop, tablet, and mobile
 - Six product categories
 - Product search functionality
 - Category-based product filtering
-- Price sorting (Low to High and High to Low)
-- Add products to shopping bag
+- Product sorting by price
+- Interactive shopping bag
+- Add and remove products
 - Increase and decrease product quantities
-- Remove products from shopping bag
 - Automatic subtotal calculation
 - Demo checkout functionality
 - Newsletter subscription interface
-- Mobile-friendly navigation
-- Responsive layout for desktop, tablet, and mobile devices
+- Mobile navigation menu
+
+## 🛍️ Product Categories
+
+| Category | Description |
+|---|---|
+| Tech & Gadgets | Smart ideas and useful technology |
+| Home & Living | Everyday home essentials |
+| Style & Accessories | Fashion and lifestyle accessories |
+| Beauty & Wellness | Personal care and wellness products |
+| Sports & Outdoors | Sports and outdoor essentials |
+| Books & Creativity | Books and creative products |
 
 ## 🛠️ Technologies Used
 
-- HTML5 — Website structure
-- CSS3 — Styling and responsive design
-- JavaScript — Interactive functionality
-- Google Fonts — Typography
-- Unsplash — Product and background images
-- Amazon S3 — Static website hosting
+- **HTML5** – Website structure
+- **CSS3** – Styling, layouts, and responsive design
+- **JavaScript** – Interactive website functionality
+- **Google Fonts** – Typography
+- **Unsplash** – Product and background images
+- **Amazon S3** – Static website hosting
 
 ## 📂 Project Structure
 
+```text
 XccessProduct/
 │
 ├── index.html
 ├── style.css
 ├── script.js
 └── README.md
+```
 
-## 🛍️ Product Categories
+## ☁️ AWS Deployment Details
 
-1. Tech & Gadgets
-2. Home & Living
-3. Style & Accessories
-4. Beauty & Wellness
-5. Sports & Outdoors
-6. Books & Creativity
+The XccessProduct website is deployed using **Amazon S3 Static Website Hosting**.
 
-## 🚀 How to Run the Project Locally
+**AWS Configuration:**
 
-1. Clone the repository:
+| Configuration | Details |
+|---|---|
+| AWS Service | Amazon S3 |
+| Bucket Name | xccessproduct |
+| Region | US East (N. Virginia) |
+| Region Code | us-east-1 |
+| Hosting Type | Static Website Hosting |
+| Index Document | index.html |
+| Access | Public Read |
+| Website Endpoint | http://xccessproduct.s3-website-us-east-1.amazonaws.com |
 
-   git clone https://github.com/your-username/XccessProduct.git
+### AWS Deployment Steps
 
-2. Open the project folder:
+1. Created an S3 bucket named `xccessproduct`.
+2. Uploaded the website files (`index.html`, `style.css`, and `script.js`).
+3. Enabled Static Website Hosting.
+4. Configured `index.html` as the index document.
+5. Disabled Block Public Access for the bucket to allow public website access.
+6. Added a bucket policy to allow public read access.
+7. Accessed the deployed website using the S3 static website endpoint.
 
-   cd XccessProduct
+### S3 Bucket Policy
 
-3. Make sure the following files are available:
+The following bucket policy allows public read access to objects inside the `xccessproduct` bucket.
 
-   - index.html
-   - style.css
-   - script.js
+```json
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "PublicReadGetObject",
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::xccessproduct/*"
+        }
+    ]
+}
+```
 
-4. Open `index.html` in your web browser.
+**Policy Explanation:**
 
-No backend installation or database configuration is required.
+- `Version`: Specifies the IAM policy language version.
+- `Effect`: Allows the specified action.
+- `Principal`: `*` means any user can access the objects.
+- `Action`: `s3:GetObject` allows users to read/download objects.
+- `Resource`: Applies the permission to all objects inside the `xccessproduct` bucket.
 
-## ☁️ AWS Deployment
-
-This website can be deployed using Amazon S3 Static Website Hosting.
-
-Basic deployment steps:
-
-1. Create an S3 bucket in AWS.
-2. Upload `index.html`, `style.css`, and `script.js`.
-3. Enable Static Website Hosting.
-4. Configure the required bucket permissions for public website access, if using direct public hosting.
-5. Open the S3 website endpoint to access the website.
-
-For production use, consider hosting through Amazon CloudFront with appropriate access controls.
-
-## ⚠️ Project Limitations
-
-This is a frontend demonstration project.
-
-- No backend integration.
-- No database connectivity.
-- No real payment gateway.
-- No actual order processing.
-- No user authentication.
-- Newsletter form does not connect to an email service.
-- Product and cart data are not permanently stored.
-
-The checkout and shopping features are for demonstration purposes only.
+**Note:** This policy makes the bucket objects publicly readable. Use it only when public access is intended.
 
 ## 🎯 Project Objective
 
-The main objective of this project is to build a responsive e-commerce website and gain practical experience in frontend development, website deployment, and AWS S3 static website hosting.
+The objective of this project was to develop a modern e-commerce website and gain practical experience in frontend development, AWS S3 configuration, static website hosting, and cloud deployment.
 
-## 👨‍💻 Author
+## 👨‍💻 Developed By
 
-Shubham Dahake
+**Shubham Dahake**
 
 GitHub: https://github.com/Shubham-Dahake
 
+**Live Project:** http://xccessproduct.s3-website-us-east-1.amazonaws.com
+
 ---
 
-⭐ If you like this project, consider giving the repository a star!
+*XccessProduct — Everyday essentials. Unexpected discoveries.*
