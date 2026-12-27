@@ -4,6 +4,21 @@
 **XccessProduct** is a modern, responsive e-commerce website designed to bring together useful, stylish, and everyday products in one place.
 
 The website features a clean editorial design, attractive product categories, interactive shopping bag, product search, and filtering functionality.
+## 🏗️ Architecture Diagram
+<img width="1536" height="1024" alt="AWS S3 Website Deployment Architecture" src="https://github.com/user-attachments/assets/2e930c15-cc3d-42f5-8bfb-a83ccb15c630" />
+
+
+**Architecture flow:**
+
+```mermaid
+flowchart LR
+    A["👤 User"] --> B["🌐 Browser"]
+    B --> C["☁️ Amazon S3"]
+    C --> D["🛍️ XccessProduct Website"]
+```
+
+
+
 
 ## 🌐 Live Website
 
