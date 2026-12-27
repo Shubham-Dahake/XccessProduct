@@ -140,8 +140,6 @@ The objective of this project was to develop a modern e-commerce website and gai
 
 **Shubham Dahake**
 
-GitHub: https://github.com/Shubham-Dahake
-
 **Live Project:** http://xccessproduct.s3-website-us-east-1.amazonaws.com
 
 ---
